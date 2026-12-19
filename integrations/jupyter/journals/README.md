@@ -118,10 +118,10 @@ ACL and are not committed to FPL Git; the template explicitly shows missing data
 
 The workbench kernels consume a resolved Tend package context, not an absolute
 module list. `journals-runtime.tend.soil` is the per-experiment manifest;
-`tend lock` writes `tend.lock.json` (`tend.lock.v1`) and
+`tend lock` writes `tend.lock.json` (`tend.lock.v2`) and
 `tend.context.soil`. The lock records the manifest digest, local package
-`journals-runtime@1.0.0`, every source path and SHA-256, and dependency-first
-load order. The same context is used by the MathLab canonical REPL and the Mu
+`journals-runtime@1.0.0`, every source path and BLAKE3 content id (`blake3:`),
+and dependency-first load order. The same context is used by the MathLab canonical REPL and the Mu
 image bridge. Both kernels load `journals-runtime@1.0.0`, `lib/math.soil` and
 `mu@0.3.0` from the resolved context and verify package versions before
 running a notebook. The generic local/git/offline/diagnostic gate is
