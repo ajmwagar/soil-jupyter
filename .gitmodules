@@ -1,0 +1,4 @@
+[submodule "soil"]
+	path = soil
+	url = https://github.com/ajmwagar/soil.git
+	branch = master
